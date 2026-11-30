@@ -71,70 +71,70 @@ rule-providers:
   fakeip-filter:
     type: http
     behavior: domain
-    format: mrs
-    path: ./ruleset/fakeip-filter.mrs
-    url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/fakeip-filter.mrs"
+    format: text
+    path: ./ruleset/fakeip-filter.list
+    url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/fakeip-filter.list"
     interval: 86400
 
   private:
     type: http
     behavior: domain
-    format: mrs
-    path: ./ruleset/private.mrs
-    url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/private.mrs"
+    format: text
+    path: ./ruleset/private.list
+    url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/private.list"
     interval: 86400
 
   trackerslist:
     type: http
     behavior: domain
-    format: mrs
-    path: ./ruleset/trackerslist.mrs
-    url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/trackerslist.mrs"
+    format: text
+    path: ./ruleset/trackerslist.list
+    url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/trackerslist.list"
     interval: 86400
 
   telegramip:
     type: http
     behavior: ipcidr
-    format: mrs
-    path: ./ruleset/telegramip.mrs
-    url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/telegramip.mrs"
+    format: text
+    path: ./ruleset/telegramip.list
+    url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/telegramip.list"
     interval: 86400
 
   privateip:
     type: http
     behavior: ipcidr
-    format: mrs
-    path: ./ruleset/privateip.mrs
-    url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/privateip.mrs"
+    format: text
+    path: ./ruleset/privateip.list
+    url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/privateip.list"
     interval: 86400
 
   bilibili:
     type: http
     behavior: domain
-    format: mrs
-    path: ./ruleset/bilibili.mrs
-    url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/bilibili.mrs"
+    format: text
+    path: ./ruleset/bilibili.list
+    url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/bilibili.list"
     interval: 86400
 
   cn:
     type: http
     behavior: domain
-    format: mrs
-    path: ./ruleset/cn.mrs
-    url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/cn.mrs"
+    format: text
+    path: ./ruleset/cn.list
+    url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/cn.list"
     interval: 86400
 
   proxy:
     type: http
     behavior: domain
-    format: mrs
-    path: ./ruleset/proxy.mrs
-    url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/proxy.mrs"
+    format: text
+    path: ./ruleset/proxy.list
+    url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/proxy.list"
     interval: 86400
 
   networktest:
     type: http
-    behavior: classical
+    behavior: domain
     format: text
     path: ./ruleset/networktest.list
     url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/networktest.list"
@@ -143,17 +143,17 @@ rule-providers:
   games-cn:
     type: http
     behavior: domain
-    format: mrs
-    path: ./ruleset/games-cn.mrs
-    url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/games-cn.mrs"
+    format: text
+    path: ./ruleset/games-cn.list
+    url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/games-cn.list"
     interval: 86400
 
   games:
     type: http
     behavior: domain
-    format: mrs
-    path: ./ruleset/games.mrs
-    url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/games.mrs"
+    format: text
+    path: ./ruleset/games.list
+    url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/games.list"
     interval: 86400
 
 #------------------------rules settings-------------------------#

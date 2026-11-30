@@ -18,12 +18,24 @@
 ||netflixdnstest8.com^$dnstype=AAAA
 ||netflixdnstest9.com^$dnstype=AAAA
 # Apple
+@@||iadsdk.apple.com^$important
 @@||mesu.apple.com^$important
 @@||xp.apple.com^$important
 @@||gdmf.apple.com^$important
+# NetSarang
 ||update.netsarangapi.com^$important
 ||update.netsarangupdate.com^$important
 ||update.netsarang.com^$important
 ||up.netsarangupdate.com^$important
 ||transact.netsarangapi.com^$important
 ||transact.netsarang.com^$important
+# Other
+@@||msec.opposhop.cn^$important
+@@||dwz.cn^$important
+@@||unpkg.com^$important
+@@||broadcast.chat.bilibili.com^$important
+@@||httpdns.bilivideo.com^$important
+@@||sysupgrade.vivo.com.cn^$important
+@@||adashbc.ut.taobao.com^$important
+@@||chatglm.cn^$important
+@@||chat.bilibili.com^$important
